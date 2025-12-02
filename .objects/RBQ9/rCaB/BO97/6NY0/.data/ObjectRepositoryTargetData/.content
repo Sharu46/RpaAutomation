@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="h22GXBw-pEupwR6ziamo6w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="rpachallenge.com" CVScreenId="1b715d94-5b13-42c8-a842-25c803dace43" CvElementArea="641, 491, 360, 54" CvType="InputBox" DesignTimeRectangle="641, 491, 360, 54" ElementType="InputBox" Guid="ab56fe95-47dd-43f6-90dd-767c34546fe4" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Rpa Challenge - Google Chrome' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1b715d94-5b13-42c8-a842-25c803dace43" CvTextArea="645, 449, 135, 18" CvTextArgument="Phone Number" CvType="Text" DesignTimeRectangle="645, 449, 135, 18" ElementType="Text" Guid="09d0ce06-222d-4045-a91a-de4f44cabdf1" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="312a45433e378e607a91c1174b95ad89.png" xmlns="">01loqb6flJkyZpI4PoTzoTQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

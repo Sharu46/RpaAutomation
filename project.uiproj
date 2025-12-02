@@ -1,0 +1,6 @@
+{
+  "Name": "RPA Automation",
+  "ProjectType": "Process",
+  "Description": "Data entry Automation",
+  "MainFile": "Main.xaml"
+}
